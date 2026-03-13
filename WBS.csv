@@ -1,0 +1,48 @@
+WBS ID,Level,Task Name,Description,Deliverable
+1,1,Project Setup,Initialize project environment,Running React project
+1.1,2,Create React Project,Initialize React + TypeScript project,Vite or Next project created
+1.2,2,Install Dependencies,Install TailwindCSS PDF libraries and utilities,Dependencies installed
+1.3,2,Configure Tailwind,Setup Tailwind CSS styling,Tailwind working
+1.4,2,Setup Folder Structure,Create basic project architecture,Project folders ready
+
+2,1,Core Layout (VSCode Style),Build application layout similar to VSCode,Editor-like UI
+2.1,2,Top Navigation Bar,Create top bar with app title and controls,Topbar component
+2.2,2,Left Sidebar Layout,Create VSCode style sidebar,Sidebar layout component
+2.3,2,Editor Area Layout,Create main reading area,Editor panel component
+2.4,2,Bottom Status Bar,Create status bar showing page info,Status bar component
+
+3,1,PDF Upload System,Allow users to upload ebook PDF,PDF file loaded
+3.1,2,File Upload Component,Create upload input for PDF files,PDF uploader component
+3.2,2,Load PDF File,Load uploaded PDF into viewer,PDF file parsed
+3.3,2,Display File in Sidebar,Show uploaded book name in sidebar,Sidebar file item
+
+4,1,PDF Reader Engine,Render and display PDF pages,Working PDF reader
+4.1,2,Integrate PDF Library,Setup pdf.js or react-pdf,PDF rendering ready
+4.2,2,Render PDF Pages,Display pages in editor panel,PDF page viewer
+4.3,2,Page Navigation,Next / previous page navigation,Page switching working
+4.4,2,Scroll Reading Mode,Allow vertical scroll reading,Smooth reading experience
+
+5,1,Reader Controls,Add reader control tools,Toolbar functionality
+5.1,2,Zoom Control,Zoom in and zoom out functionality,Zoom working
+5.2,2,Page Indicator,Show current page and total pages,Page indicator working
+5.3,2,Navigation Buttons,Add next and previous buttons,Navigation UI working
+
+6,1,VSCode Experience Features,Enhance UI to feel like developer IDE,Developer-style reader
+6.1,2,Dark Mode Theme,Implement VSCode dark theme,Dark UI working
+6.2,2,Keyboard Shortcuts,Add shortcuts for navigation,Keyboard navigation
+6.3,2,Resizable Panels,Allow sidebar resizing,Resizable layout
+
+7,1,Future Enhancements,Optional advanced features,Extended functionality
+7.1,2,Highlight Text,Allow highlighting text like code editor,Highlight system
+7.2,2,Reader Notes,Allow user notes like comments,Inline notes
+7.3,2,Split View Reading,Allow two-page reading view,Split editor
+7.4,2,AI Summary,Generate summary for chapters,AI reading helper
+
+8,1,UI Polish,Improve user experience,Refined interface
+8.1,2,Icons Integration,Add icons for UI actions,Icon system
+8.2,2,Animations,Add small UI animations,Smooth interaction
+8.3,2,Loading State,Show loading indicators,Better UX
+
+9,1,Deployment,Deploy application online,Live web app
+9.1,2,Build Project,Create production build,Production bundle
+9.2,2,Deploy Hosting,Deploy to Vercel or Netlify,Live website

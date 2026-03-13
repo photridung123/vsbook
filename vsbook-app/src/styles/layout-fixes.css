@@ -1,0 +1,54 @@
+/* Layout Fixes for VSBook */
+
+/* Ensure TopBar menu items are horizontal */
+.topbar-menu {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+  height: 100%;
+}
+
+/* Dropdown menu positioning fix */
+.menu-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 100;
+  min-width: 220px;
+  max-width: 280px;
+}
+
+/* Ensure sidebar is visible by default */
+aside[class*="sidebar"] {
+  display: flex !important;
+}
+
+/* Prevent menu items from stacking vertically */
+.menu-items-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+}
+
+/* Fix dropdown overflow */
+.menu-dropdown-container {
+  overflow: visible;
+  position: relative;
+}
+
+/* Ensure proper z-index layering */
+.topbar {
+  z-index: 50;
+}
+
+.menu-dropdown {
+  z-index: 100;
+}
+
+.sidebar {
+  z-index: 40;
+}
+
+.editor-panel {
+  z-index: 10;
+}
